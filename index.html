@@ -1,0 +1,100 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Study Planner</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+            },
+            colors: {
+              primary: 'var(--primary-color, #818cf8)',
+              'primary-focus': 'var(--primary-focus-color, #6366f1)',
+              'primary-content': 'var(--primary-content-color, #ffffff)',
+              secondary: 'var(--secondary-color, #34d399)',
+              'secondary-focus': 'var(--secondary-focus-color, #10b981)',
+              'secondary-content': 'var(--secondary-content-color, #ffffff)',
+              accent: 'var(--accent-color, #f472b6)',
+              'accent-focus': 'var(--accent-focus-color, #ec4899)',
+              'accent-content': 'var(--accent-content-color, #ffffff)',
+              neutral: 'var(--neutral-color, #4b5563)',
+              'neutral-focus': 'var(--neutral-focus-color, #374151)',
+              'neutral-content': 'var(--neutral-content-color, #ffffff)',
+              'base-100': 'var(--base-100-color, #1f2937)',
+              'base-200': 'var(--base-200-color, #374151)',
+              'base-300': 'var(--base-300-color, #4b5563)',
+              'base-content': 'var(--base-content-color, #e5e7eb)',
+              info: 'var(--info-color, #60a5fa)',
+              success: 'var(--success-color, #34d399)',
+              warning: 'var(--warning-color, #fbbf24)',
+              error: 'var(--error-color, #f87171)',
+            },
+            animation: {
+                'fade-in': 'fadeIn 0.5s ease-in-out',
+                'slide-in-up': 'slideInUp 0.5s ease-in-out',
+            },
+            keyframes: {
+                fadeIn: {
+                    '0%': { opacity: '0' },
+                    '100%': { opacity: '1' },
+                },
+                slideInUp: {
+                    '0%': { transform: 'translateY(20px)', opacity: '0' },
+                    '100%': { transform: 'translateY(0)', opacity: '1' },
+                }
+            }
+          },
+        },
+      };
+    </script>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #1f2937; /* base-100 */
+      background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.04) 1px, transparent 0);
+      background-size: 25px 25px;
+    }
+    .btn {
+        transition-property: all;
+        transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+        transition-duration: 300ms;
+    }
+    .btn:hover {
+        transform: translateY(-0.125rem); /* -translate-y-0.5 */
+    }
+    .glass {
+      background: rgba(255, 255, 255, 0.05);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+  </style>
+  <!--
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.27.0"
+  }
+}
+</script>
+  -->
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-base-100 text-base-content">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
